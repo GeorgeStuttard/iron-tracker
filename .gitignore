@@ -1,0 +1,10 @@
+# Personal data — never commit
+iron-data.json
+iron-data-*.json
+iron-exports-processed/
+
+# System files
+.DS_Store
+*.tmp
+iron-data.backup.json
+iron-watcher.log
